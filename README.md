@@ -1,11 +1,11 @@
-        AHORCADO TP FINAL 
+AHORCADO TP FINAL 
 
-        JUEGO CREADO POR 
-@mateodiluc
-@juanma12343431
-        DESCRIPCION
-Este proyecto consiste en un juego del Ahorcado desarrollado en lenguaje C. 
-El objetivo es adivinar la palabra oculta ingresando letras antes de quedarse sin intentos disponibles.
+JUEGO CREADO POR 
+        @mateodiluc
+        @juanma12343431
+DESCRIPCION
+        Este proyecto consiste en un juego del Ahorcado desarrollado en lenguaje C. 
+        El objetivo es adivinar la palabra oculta ingresando letras antes de quedarse sin intentos disponibles.
 
 --------------------------------
         Como buildear el proyecto
