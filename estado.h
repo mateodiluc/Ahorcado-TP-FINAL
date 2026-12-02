@@ -14,12 +14,7 @@ typedef struct {
     Jugador jugador;
     char palabra_secreta[MAX_PALABRA];
 
-    /*
-     * Cada posicion indica si la letra correspondiente fue usada.
-     * Indice 0: a, indice 1: b, ..., indice 25: z.
-     */
     int letras_usadas[CANT_LETRAS];
-
     int errores;
     int terminada;
     int ganada;
